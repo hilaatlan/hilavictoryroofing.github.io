@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Commercial Roof Inspection — Victory E&I Roofing | South Florida</title>
+  <meta name="description" content="Request a free commercial roof inspection from Victory E&I Roofing and Construction. Licensed, insured, 20+ years serving Miami-Dade, Broward & Palm Beach. License CCC1333273.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      color: #1a1a2e;
+      background: #fff;
+      line-height: 1.6;
+    }
+
+    /* NAV */
+    nav {
+      background: #0f1f3d;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    nav .logo {
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+    }
+    nav .logo span { color: #f59e0b; }
+    nav .nav-phone {
+      color: #f59e0b;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #0f1f3d 0%, #1a3a6b 60%, #1e4d8c 100%);
+      padding: 64px 24px 72px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-inner { max-width: 700px; margin: 0 auto; position: relative; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(245,158,11,0.15);
+      border: 1px solid rgba(245,158,11,0.4);
+      color: #f59e0b;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 100px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(1.9rem, 5vw, 2.9rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+    .hero h1 span { color: #f59e0b; }
+    .hero p {
+      color: rgba(255,255,255,0.75);
+      font-size: 1.05rem;
+      max-width: 520px;
+      margin: 0 auto 32px;
+    }
+    .trust-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: rgba(255,255,255,0.85);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .trust-item .check { color: #f59e0b; font-size: 1rem; }
+
+    /* FORM SECTION */
+    .form-section {
+      background: #f8fafc;
+      padding: 64px 24px;
+    }
+    .form-container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 40px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    .form-header {
+      background: #0f1f3d;
+      padding: 28px 32px;
+      text-align: center;
+    }
+    .form-header h2 {
+      color: #fff;
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .form-header p {
+      color: rgba(255,255,255,0.65);
+      font-size: 0.85rem;
+    }
+    .form-body { padding: 32px; }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+    @media (max-width: 500px) { .form-row { grid-template-columns: 1fr; } }
+    .form-group { margin-bottom: 16px; }
+
+    label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #374151;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+    input, select, textarea {
+      width: 100%;
+      border: 1.5px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 11px 14px;
+      font-size: 0.95rem;
+      color: #1f2937;
+      background: #fff;
+      transition: border-color 0.15s, box-shadow 0.15s;
+      font-family: inherit;
+      appearance: none;
+      -webkit-appearance: none;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #1a3a6b;
+      box-shadow: 0 0 0 3px rgba(26,58,107,0.1);
+    }
+    textarea { resize: vertical; min-height: 90px; }
+    select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%236b7280' d='M1 1l5 5 5-5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px; }
+
+    /* TCPA */
+    .tcpa-box {
+      background: #f0f4ff;
+      border: 1px solid #c7d7f5;
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+    .tcpa-label {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      cursor: pointer;
+      text-transform: none;
+      letter-spacing: 0;
+      font-weight: normal;
+      font-size: 0.78rem;
+      color: #374151;
+      line-height: 1.5;
+    }
+    .tcpa-label input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      margin-top: 1px;
+      accent-color: #1a3a6b;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    /* SUBMIT */
+    .btn-submit {
+      width: 100%;
+      background: #f59e0b;
+      color: #1a1a2e;
+      font-size: 1rem;
+      font-weight: 800;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.1s;
+      letter-spacing: 0.3px;
+    }
+    .btn-submit:hover { background: #d97706; }
+    .btn-submit:active { transform: scale(0.99); }
+    .btn-submit:disabled { background: #9ca3af; cursor: not-allowed; }
+    .form-disclaimer {
+      text-align: center;
+      font-size: 0.72rem;
+      color: #9ca3af;
+      margin-top: 12px;
+      line-height: 1.5;
+    }
+
+    /* WHY US */
+    .why-section { padding: 64px 24px; background: #fff; }
+    .section-label {
+      text-align: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #f59e0b;
+      margin-bottom: 12px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: clamp(1.4rem, 3.5vw, 2rem);
+      font-weight: 900;
+      color: #0f1f3d;
+      margin-bottom: 48px;
+    }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; max-width: 900px; margin: 0 auto; }
+    .card {
+      border: 1.5px solid #e5e7eb;
+      border-radius: 14px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    .card-icon { font-size: 2.2rem; margin-bottom: 14px; }
+    .card h3 { font-size: 1rem; font-weight: 800; color: #0f1f3d; margin-bottom: 8px; }
+    .card p { font-size: 0.88rem; color: #6b7280; line-height: 1.6; }
+
+    /* WHAT TO EXPECT */
+    .steps-section { background: #0f1f3d; padding: 64px 24px; }
+    .steps-section .section-title { color: #fff; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; max-width: 900px; margin: 0 auto; }
+    .step { text-align: center; }
+    .step-num {
+      width: 48px; height: 48px;
+      background: #f59e0b;
+      color: #1a1a2e;
+      font-weight: 900;
+      font-size: 1.2rem;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 16px;
+    }
+    .step h3 { color: #fff; font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+    .step p { color: rgba(255,255,255,0.6); font-size: 0.85rem; }
+
+    /* FOOTER */
+    footer {
+      background: #07101f;
+      padding: 32px 24px;
+      text-align: center;
+    }
+    footer .company-name { color: #fff; font-weight: 800; font-size: 1rem; margin-bottom: 6px; }
+    footer .details { color: rgba(255,255,255,0.5); font-size: 0.8rem; line-height: 1.8; }
+    footer a { color: #f59e0b; text-decoration: none; }
+    footer .license { color: rgba(255,255,255,0.3); font-size: 0.72rem; margin-top: 16px; }
+
+    /* STICKY CTA on mobile */
+    @media (max-width: 600px) {
+      .sticky-cta {
+        position: fixed;
+        bottom: 0; left: 0; right: 0;
+        background: #f59e0b;
+        padding: 14px 24px;
+        text-align: center;
+        z-index: 100;
+        box-shadow: 0 -4px 20px rgba(0,0,0,0.15);
+      }
+      .sticky-cta a {
+        color: #1a1a2e;
+        font-weight: 800;
+        font-size: 1rem;
+        text-decoration: none;
+      }
+      body { padding-bottom: 60px; }
+    }
+    @media (min-width: 601px) { .sticky-cta { display: none; } }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Victory <span>E&I</span> Roofing & Construction</div>
+  <a href="tel:+19546342028" class="nav-phone">📞 (954) 634-2028</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">South Florida's Commercial Roofing Specialists</div>
+    <h1>Free Commercial Roof Inspection — <span>No Pressure, No Obligation</span></h1>
+    <p>We inspect office buildings, warehouses, retail centers, condos & HOAs across Miami-Dade, Broward, and Palm Beach County. Licensed & insured since 2004.</p>
+    <div class="trust-row">
+      <div class="trust-item"><span class="check">✓</span> 20+ Years Experience</div>
+      <div class="trust-item"><span class="check">✓</span> License CCC1333273</div>
+      <div class="trust-item"><span class="check">✓</span> Free Written Report</div>
+      <div class="trust-item"><span class="check">✓</span> No Obligation</div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="form-section">
+  <div class="form-container">
+    <div class="form-header">
+      <h2>Request Your Free Roof Inspection</h2>
+      <p>We'll contact you within 1 business hour to schedule</p>
+    </div>
+    <div class="form-body">
+      <!--
+        SETUP INSTRUCTIONS:
+        1. Go to formspree.io and create a free account
+        2. Create a new form → copy your form ID (looks like: xpznqvwk)
+        3. Replace "YOUR_FORM_ID" below with your actual ID
+        4. Set the redirect to: https://hilavictoryroofing.github.io/thank-you.html
+      -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="hidden" name="_subject" value="New Roof Inspection Request — Victory E&I">
+        <input type="hidden" name="_next" value="https://hilavictoryroofing.github.io/thank-you.html">
+
+        <div class="form-row">
+          <div>
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="John Smith" required>
+          </div>
+          <div>
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="(954) 000-0000" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="john@yourbuilding.com" required>
+        </div>
+
+        <div class="form-row">
+          <div>
+            <label for="building_type">Building Type *</label>
+            <select id="building_type" name="building_type" required>
+              <option value="" disabled selected>Select type…</option>
+              <option>HOA / Condo</option>
+              <option>Office Building</option>
+              <option>Warehouse / Industrial</option>
+              <option>Retail Strip / Shopping Center</option>
+              <option>Mixed Use</option>
+              <option>Other Commercial</option>
+            </select>
+          </div>
+          <div>
+            <label for="county">County *</label>
+            <select id="county" name="county" required>
+              <option value="" disabled selected>Select county…</option>
+              <option>Miami-Dade</option>
+              <option>Broward</option>
+              <option>Palm Beach</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Tell us about your roof (optional)</label>
+          <textarea id="message" name="message" placeholder="Building age, current issues, when you'd like us to come out…"></textarea>
+        </div>
+
+        <!-- TCPA CONSENT — checkbox must remain UNCHECKED by default -->
+        <div class="tcpa-box">
+          <label class="tcpa-label">
+            <input type="checkbox" name="tcpa_consent" value="yes">
+            <span>
+              I consent to be contacted by <strong>Victory E&I Roofing and Construction, LLC</strong> at the phone number and email I provided above regarding my roof inspection request. I understand I may receive calls, texts, or emails. I agree to Victory E&I's terms and privacy policy. Consent is not required to receive services. Message & data rates may apply. Reply STOP to opt out of texts.
+            </span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn-submit" id="submitBtn">
+          Request My Free Inspection →
+        </button>
+        <p class="form-disclaimer">
+          By submitting this form you agree to be contacted by Victory E&I Roofing. We never sell your information.<br>
+          Licensed &amp; Insured · CCC1333273 · victoryroofer.com
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-section">
+  <p class="section-label">Why choose Victory E&I</p>
+  <h2 class="section-title">What You Get With Our Inspection</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">📋</div>
+      <h3>Full Written Report</h3>
+      <p>Photos of every problem area, recommended repairs, and a clear estimate. Shareable with your board or insurance company.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🏛️</div>
+      <h3>Licensed & Permitted</h3>
+      <p>Every job is pulled with permits. State-certified general contractor (CCC1333273) serving South Florida since 2004.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🌀</div>
+      <h3>Hurricane Ready</h3>
+      <p>We know what Florida insurers look for. We help you document, claim, and protect your building before the season hits.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">👨‍👩‍👧</div>
+      <h3>Family Owned</h3>
+      <p>Not a franchise. The same family has been roofing South Florida for 20+ years. Your building gets our personal attention.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="steps-section">
+  <p class="section-label" style="color: #f59e0b;">What happens next</p>
+  <h2 class="section-title">3 Simple Steps</h2>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h3>Submit the Form</h3>
+      <p>Takes 60 seconds. We'll confirm within 1 business hour.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <h3>We Come to You</h3>
+      <p>A licensed roofer visits your building, inspects the full roof, and documents everything with photos.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <h3>You Get the Report</h3>
+      <p>Written inspection report and honest recommendation — no pressure, no obligation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="company-name">Victory E&I Roofing and Construction, LLC</div>
+  <div class="details">
+    2821 East Commercial Blvd, Suite 219, Fort Lauderdale, FL 33308<br>
+    <a href="tel:+19546342028">(954) 634-2028</a> &nbsp;·&nbsp;
+    <a href="https://victoryroofer.com" target="_blank">victoryroofer.com</a><br>
+    Miami-Dade · Broward · Palm Beach
+  </div>
+  <div class="license">State Certified Roofing Contractor · License CCC1333273 · © 2025 Victory E&I Roofing and Construction, LLC</div>
+</footer>
+
+<!-- Mobile sticky call button -->
+<div class="sticky-cta">
+  <a href="tel:+19546342028">📞 Call Now: (954) 634-2028</a>
+</div>
+
+</body>
+</html>
